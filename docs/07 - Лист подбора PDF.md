@@ -1,7 +1,7 @@
 # Лист подбора PDF
 
 > [!example] Скриншот: Конструктор листа
-> ![[assets/screenshots/gang-sheet-constructor.png]]
+> ![[assets/screenshots/Сайт 1 реф 3.png]]
 
 > [!example] Скриншот: Сгенерированный PDF
 > ![[assets/screenshots/gang-sheet-pdf.png]]
