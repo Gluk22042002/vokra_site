@@ -6,7 +6,9 @@ uploads/2026-07/*
 !uploads/2026-07/.gitkeep
 vendor/FPDF-master/
 vendor/TCPDF-main/
+*.zip
 *.log
+*.err
 .DS_Store
 Thumbs.db
 test_tfpdf.pdf
