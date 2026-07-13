@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2a2a"/>
+      <stop offset="100%" style="stop-color:#1a1a1a"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <g transform="translate(80, 60)" filter="url(#shadow)">
+    <!-- T-shirt body -->
+    <path d="M40 0 L120 0 L160 60 L140 80 L120 60 L120 280 L40 280 L40 60 L20 80 L0 60 Z" fill="url(#shirt)" stroke="#333" stroke-width="2"/>
+    <!-- Collar -->
+    <path d="M60 0 Q100 30 140 0" stroke="#444" stroke-width="3" fill="none"/>
+    <!-- Design on shirt -->
+    <rect x="55" y="80" width="90" height="120" rx="8" fill="#e67e22" opacity="0.9"/>
+    <text x="100" y="130" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold" font-family="sans-serif">VOKRA</text>
+    <text x="100" y="150" text-anchor="middle" fill="#fff" font-size="8" font-family="sans-serif">DTF PRINT</text>
+    <path d="M70 165 L100 140 L130 165 L100 190 Z" fill="#fff" opacity="0.3"/>
+  </g>
+</svg>

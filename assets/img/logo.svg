@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" fill="none">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e67e22"/>
+      <stop offset="50%" stop-color="#f39c12"/>
+      <stop offset="100%" stop-color="#e67e22"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cccccc"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Icon background -->
+  <rect x="4" y="8" width="48" height="48" rx="12" fill="url(#g1)"/>
+  <!-- Printer icon -->
+  <path d="M16 22h16v-4H16v4z" fill="#fff" opacity=".9"/>
+  <rect x="14" y="20" width="20" height="12" rx="2" fill="#fff"/>
+  <path d="M17 28h14v8H17v-8z" fill="rgba(230,126,34,.3)" rx="1"/>
+  <rect x="20" y="36" width="8" height="6" rx="1" fill="#fff" opacity=".7"/>
+  <!-- Paper coming out -->
+  <rect x="18" y="32" width="12" height="10" rx="1" fill="#fff" opacity=".5"/>
+  <!-- DTF text on paper -->
+  <text x="24" y="39" text-anchor="middle" fill="#e67e22" font-size="5" font-weight="bold" font-family="sans-serif">DTF</text>
+  <!-- Brand text -->
+  <text x="62" y="38" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="url(#g2)" letter-spacing="-0.5">VOKRA</text>
+  <!-- Subtitle -->
+  <text x="62" y="50" font-family="Inter, Arial, sans-serif" font-size="8" font-weight="500" fill="#666677" letter-spacing="2">DTF PRINT STUDIO</text>
+</svg>

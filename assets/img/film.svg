@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="film2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff"/>
+      <stop offset="100%" style="stop-color:#e0e0e0"/>
+    </linearGradient>
+    <filter id="shadow2">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg2)"/>
+  <g transform="translate(60, 50)" filter="url(#shadow2)">
+    <rect x="20" y="20" width="240" height="340" rx="4" fill="url(#film2)" stroke="#ccc" stroke-width="1"/>
+    <line x1="80" y1="20" x2="80" y2="360" stroke="#eee" stroke-width="0.5"/>
+    <line x1="140" y1="20" x2="140" y2="360" stroke="#eee" stroke-width="0.5"/>
+    <line x1="200" y1="20" x2="200" y2="360" stroke="#eee" stroke-width="0.5"/>
+    <line x1="20" y1="100" x2="260" y2="100" stroke="#eee" stroke-width="0.5"/>
+    <line x1="20" y1="180" x2="260" y2="180" stroke="#eee" stroke-width="0.5"/>
+    <line x1="20" y1="260" x2="260" y2="260" stroke="#eee" stroke-width="0.5"/>
+    <rect x="30" y="30" width="40" height="60" rx="3" fill="#e67e22" opacity="0.8"/>
+    <rect x="90" y="30" width="40" height="60" rx="3" fill="#3498db" opacity="0.8"/>
+    <rect x="150" y="30" width="40" height="60" rx="3" fill="#e74c3c" opacity="0.8"/>
+    <rect x="210" y="30" width="40" height="60" rx="3" fill="#27ae60" opacity="0.8"/>
+    <rect x="30" y="110" width="40" height="60" rx="3" fill="#9b59b6" opacity="0.8"/>
+    <rect x="90" y="110" width="40" height="60" rx="3" fill="#f39c12" opacity="0.8"/>
+    <rect x="150" y="110" width="40" height="60" rx="3" fill="#1abc9c" opacity="0.8"/>
+    <rect x="210" y="110" width="40" height="60" rx="3" fill="#e67e22" opacity="0.8"/>
+    <rect x="30" y="190" width="40" height="60" rx="3" fill="#3498db" opacity="0.8"/>
+    <rect x="90" y="190" width="40" height="60" rx="3" fill="#e74c3c" opacity="0.8"/>
+    <rect x="150" y="190" width="40" height="60" rx="3" fill="#27ae60" opacity="0.8"/>
+    <rect x="210" y="190" width="40" height="60" rx="3" fill="#9b59b6" opacity="0.8"/>
+    <text x="140" y="400" text-anchor="middle" fill="#666" font-size="12" font-family="sans-serif">DTF Transfer Film</text>
+  </g>
+</svg>

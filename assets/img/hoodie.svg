@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#0d0d0d"/>
+    </linearGradient>
+    <linearGradient id="hoodie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2a2a2a"/>
+      <stop offset="100%" style="stop-color:#1a1a1a"/>
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="10" stdDeviation="20" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <g transform="translate(70, 40)" filter="url(#shadow)">
+    <!-- Hoodie body -->
+    <path d="M50 30 L130 30 L170 90 L150 110 L130 90 L130 310 L50 310 L30 110 L10 90 Z" fill="url(#hoodie)" stroke="#333" stroke-width="2"/>
+    <!-- Hood -->
+    <path d="M50 30 Q100 -20 150 30" stroke="#333" stroke-width="3" fill="#222"/>
+    <!-- Pocket -->
+    <rect x="70" y="200" width="60" height="40" rx="5" stroke="#444" stroke-width="1" fill="none"/>
+    <!-- Strings -->
+    <line x1="90" y1="30" x2="85" y2="80" stroke="#666" stroke-width="2"/>
+    <line x1="110" y1="30" x2="115" y2="80" stroke="#666" stroke-width="2"/>
+    <!-- Design -->
+    <rect x="60" y="100" width="80" height="80" rx="8" fill="#e67e22" opacity="0.9"/>
+    <text x="100" y="140" text-anchor="middle" fill="#fff" font-size="12" font-weight="bold" font-family="sans-serif">VOKRA</text>
+    <text x="100" y="158" text-anchor="middle" fill="#fff" font-size="7" font-family="sans-serif">DTF PRINT</text>
+  </g>
+</svg>

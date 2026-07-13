@@ -1,0 +1,23 @@
+RewriteEngine On
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+RewriteRule ^admin$ /admin/index.php [L]
+RewriteRule ^admin/(.*)$ /admin/$1 [L]
+RewriteRule ^order$ /order.php [L]
+RewriteRule ^api/(.*)$ /api/$1 [L]
+
+<Files "*.php">
+    Order Allow,Deny
+    Allow from all
+</Files>
+
+<Directory "uploads">
+    Options -Indexes
+    <FilesMatch "\.(png|jpg|jpeg|gif|svg|pdf)$">
+        Allow from all
+    </FilesMatch>
+</Directory>
+
+ErrorDocument 404 /index.php

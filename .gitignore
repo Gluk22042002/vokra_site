@@ -1,0 +1,14 @@
+db/*.sqlite
+db/*.db
+uploads/orders/*
+!uploads/orders/.gitkeep
+uploads/2026-07/*
+!uploads/2026-07/.gitkeep
+vendor/FPDF-master/
+vendor/TCPDF-main/
+*.log
+.DS_Store
+Thumbs.db
+test_tfpdf.pdf
+mysql_data/
+my.ini
